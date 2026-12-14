@@ -1,148 +1,162 @@
-# 👋 Hi, I'm Gurudatta Irale!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Gurudatta%20Irale&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Backend%20Developer%20%7C%20Python%20%7C%20AWS&descSize=18&descAlignY=68" width="100%" />
 
-\<h3 align="center">🐍 Python Developer | ⚙️ Backend Engineer | ☁️ Cloud Enthusiast\</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=620&lines=BE+Computer+Engineering+Graduate+2026;Building+REST+APIs+with+FastAPI+and+Flask;AWS+%7C+MongoDB+%7C+PostgreSQL;Open+to+work+in+Pune+%7C+Bangalore+%7C+Remote" alt="Typing intro" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+with+Python+%26+Django;Exploring+Cloud+%26+Backend+Technologies;Turning+Ideas+into+Real+Projects+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+with+Python+%26+Django;Exploring+Cloud+%26+Backend+Technologies;Turning+Ideas+into+Real+Projects+%F0%9F%9A%80)" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
-\</p>
+<p align="center">
+  <a href="https://linkedin.com/in/guruirale"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:gurudatta106@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/gurudattairale"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.codechef.com/users/catburglar_25"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://hackerrank.com/profile/gurudattairale01"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+</p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-## 🌟 About Me
+<h2 align="center">About Me</h2>
 
-🎓 Computer Engineering graduate with an interest in software development.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=I+turn+ideas+into+clean%2C+working+APIs;I+deploy+them+on+the+cloud+with+AWS;Looking+for+a+backend+%2F+software+developer+role" alt="About typing" />
+</p>
 
-- 💻 Developing applications using Python and modern backend technologies.
-- 🐍 Exploring Django, Flask and FastAPI.
-- ☁️ Hands-on experience with AWS cloud infrastructure.
-- 🗄️ Working with MySQL, PostgreSQL and MongoDB.
-- 🧠 Practicing Data Structures and Algorithms.
-- 🚀 Passionate about learning, building and solving real-world problems.
+```python
+class Developer:
+    name = "Gurudatta Irale"
+    role = "Backend Developer (Fresher)"
+    education = "B.E. Computer Engineering, SPPU (2026)"
+    stack = ["Python", "FastAPI", "Django", "Flask", "MongoDB", "AWS"]
+    building = "Job Application Tracker + Reminder API"
+    learning = ["System Design", "AWS", "LLM / RAG apps"]
+    open_to = ["Pune", "Bangalore", "Remote"]
+    contact = "gurudatta106@gmail.com"
+```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-## 🧰 My Tech Universe
+<h2 align="center">Tech Stack</h2>
 
-### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,django,flask,mongodb,mysql,postgres,aws,docker,linux,nginx,apache,git,github,postman,pytest&perline=8" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js](https://skillicons.dev/icons?i=python,cpp,java,js)" />
-\</p>
+<p align="center">
+  <b>Backend:</b> FastAPI · Django · Flask &nbsp;|&nbsp;
+  <b>Database:</b> MongoDB · MySQL · PostgreSQL &nbsp;|&nbsp;
+  <b>Cloud:</b> AWS · Docker
+</p>
 
-### ⚙️ Backend & Frontend
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,flask,fastapi,react,html,css,bootstrap](https://skillicons.dev/icons?i=django,flask,fastapi,react,html,css,bootstrap)" />
-\</p>
+<h2 align="center">Projects</h2>
 
-### 🗄️ Databases & Cloud
+### Employee Attendance System API
+`Python` `FastAPI` `MongoDB` `Postman` `Swagger UI`
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,gcp](https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,gcp)" />
-\</p>
+- Built a REST API for punch-in/punch-out and attendance record handling, with request validation and error responses.
+- Implemented CRUD and analytics endpoints backed by MongoDB.
+- Tested and debugged endpoints using Postman and Swagger UI.
 
-### 🔧 Tools & Platforms
+[View Repository](https://github.com/iraleGurudatta/Employee-Attendance-Analytics-APIs)
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,git,github,docker,vscode,postman](https://skillicons.dev/icons?i=linux,git,github,docker,vscode,postman)" /> \</p>
+### Chatbot-RAG: Real-Time AI Search Assistant
+`Python` `FastAPI` `LangChain` `LangGraph` `Groq` `Serper API`
 
----
+- Built an AI assistant that queries the web live to answer current-information requests, exposed through REST endpoints.
+- Orchestrated the agent with LangChain and LangGraph, using Groq for inference and Google Serper for search.
 
-## 🚀 Projects That I've Built
+[View Repository](https://github.com/iraleGurudatta/personal-chatbot)
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+### PDF Craft: PDF Management Microservice
+`Python` `Flask` `React.js` `PyMuPDF` `pdfplumber` `ReportLab`
 
-### 🧠 AutoInsight
+- Built a 9-endpoint REST API covering merge, split, compress, watermark and PDF to DOCX/image conversion.
+- Integrated the API end to end with a React.js frontend.
 
-**Smart Data Preprocessing & Analytics**
+[View Repository](https://github.com/iraleGurudatta/Pdf-Manager)
 
-A no-code platform for data preprocessing, machine learning and analytics.
+### AutoInsight: Smart Data Preprocessing Tool
+`Python` `Streamlit` · Published in IRJMETS · Presented at PRECCON
 
-`Python` `Streamlit` `Scikit-learn` `XGBoost`
+- Built a pipeline that automates data cleaning (missing values, encoding, scaling) with built-in visualization.
+- Developed in a 4-person team using sprints and peer code reviews.
 
-\</td>
-\<td width="50%" valign="top">
+[View Repository](https://github.com/iraleGurudatta/autoinsight)
 
-### ☁️ AWS Multi-Tier Website
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-**Cloud Infrastructure Project**
+<h2 align="center">Experience</h2>
 
-Multi-tier web application with cloud infrastructure, managed database and load balancing.
+**Cloud Computing Intern**, Maxgen Technology Pvt. Ltd. · *Dec 2024 – Jan 2025*
 
-`AWS` `EC2` `RDS` `VPC` `MySQL`
+`AWS` `EC2` `RDS` `S3` `ELB` `Auto Scaling` `CloudWatch` `Apache` `Nginx` `Git`
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+- Architected a secure 3-tier system across 5 AWS services (EC2, RDS, S3, ELB, Auto Scaling).
+- Configured CloudWatch monitoring and debugged IAM and security-group access issues.
+- Deployed the application on EC2 using Apache / Nginx and documented the deployment process.
 
-### 📄 PDF Craft
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-**PDF Management Application**
+<h2 align="center">Achievements</h2>
 
-PDF processing application supporting merging, splitting, compression and document operations.
+<p align="center">
+  <img src="https://img.shields.io/badge/HackerRank-5★_Gold_Badge-2EC866?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HackerRank-Python_Verified-1BA94C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bharat_AI_Quest-NPCI_×_NVIDIA-76B900?style=for-the-badge" />
+</p>
 
-`Flask` `React` `Python` `REST API`
+<p align="center">
+  <img src="https://img.shields.io/badge/E--Summit_2026-Campus_Ambassador-F75C7E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Arcade-Cloud_%7C_Data_%7C_AI_Labs-4285F4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Research-Published_in_IRJMETS-8A2BE2?style=for-the-badge" />
+</p>
 
-\</td> \<td width="50%" valign="top">
+<table align="center">
+  <tr>
+    <td><b>HackerRank</b></td>
+    <td>5-Star Gold Badge and Verified Certificate in Python</td>
+  </tr>
+  <tr>
+    <td><b>Bharat AI Quest</b></td>
+    <td>Participant, organised by NPCI and NVIDIA at IIT Bombay</td>
+  </tr>
+  <tr>
+    <td><b>E-Summit 2026</b></td>
+    <td>Campus Ambassador, IIT Roorkee</td>
+  </tr>
+  <tr>
+    <td><b>Publication</b></td>
+    <td>AutoInsight published in IRJMETS and presented at PRECCON</td>
+  </tr>
+  <tr>
+    <td><b>Google Arcade</b></td>
+    <td>Completed cloud, data and AI labs</td>
+  </tr>
+  <tr>
+    <td><b>Leadership</b></td>
+    <td>Sports Coordinator, Computer Engineering Department</td>
+  </tr>
+</table>
 
-### 🍲 Recipe App
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%" />
 
-**Django Web Application**
+<h2 align="center">GitHub Stats</h2>
 
-A web application for managing and organizing recipes.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=false&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical&hide_border=true" />
+</p>
 
-`Python` `Django`
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
+</p>
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=react-dark&hide_border=true&area=true" width="95%" />
+</p>
 
-### 🤖 Chatbot RAG
-
-**AI & Intelligent Applications**
-
-Exploring retrieval-augmented generation and conversational AI.
-
-`Python` `RAG` `LLMs`
-
-\</td> \<td width="50%" valign="top">
-
-### 🌐 More Projects
-
-**Explore My Development Journey**
-
-Check out my repositories for more projects, experiments and coding practice.
-
-[Explore all repositories →](https://github.com/iraleGurudatta?tab=repositories)
-
-\</td> \</tr> \</table>
-
----
-
-## 📊 GitHub Dashboard
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=iraleGurudatta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=iraleGurudatta\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=iraleGurudatta&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=iraleGurudatta\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 📈 My Contribution Graph
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta\&bg_color=1a1b27\&color=70a5fd\&line=bf91f3\&point=38bdae\&area=true\&hide_border=true)" width="100%" /> \</p>
-
----
-
-## 🤝 Let's Connect!
-
-\<p align="center">   \<a href="[https://github.com/iraleGurudatta](https://github.com/iraleGurudatta)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/guruirale/](https://linkedin.com/in/guruirale/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=iraleGurudatta&label=Profile%20Visitors&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=iraleGurudatta\&label=Profile%20Visitors\&color=blueviolet\&style=for-the-badge)" /> \</p>
-
-\<h3 align="center">💜 Code. Create. Collaborate. Repeat. 🚀\</h3>
-
-\<p align="center">   \<i>Thanks for visiting my profile. Let's build something amazing!\</i> \</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
