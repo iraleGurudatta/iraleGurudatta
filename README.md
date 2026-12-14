@@ -1,91 +1,148 @@
-&#x20;\<h1 align="center">Gurudatta Irale\</h1>
+# 👋 Hi, I'm Gurudatta Irale!
 
-\<h3 align="center">Software Developer | Python | Backend | Cloud Computing\</h3>
-
-\<p align="center">   \<a href="[https://github.com/iraleGurudatta](https://github.com/iraleGurudatta)">     \<img src="[https://komarev.com/ghpvc/?username=iraleGurudatta&label=Profile%20Views&color=2563eb&style=flat-square](https://komarev.com/ghpvc/?username=iraleGurudatta\&label=Profile%20Views\&color=2563eb\&style=flat-square)" />   \</a>   \<a href="[https://github.com/iraleGurudatta?tab=followers](https://github.com/iraleGurudatta?tab=followers)">     \<img src="[https://img.shields.io/github/followers/iraleGurudatta?label=Followers&style=flat-square&color=2563eb](https://img.shields.io/github/followers/iraleGurudatta?label=Followers\&style=flat-square\&color=2563eb)" />   \</a> \</p>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Developing+with+Python;Exploring+Cloud+Infrastructure;Turning+Ideas+into+Code](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=600\&lines=Building+Backend+Applications;Developing+with+Python;Exploring+Cloud+Infrastructure;Turning+Ideas+into+Code)" /> \</p>
-
----
-
-### 01 / Introduction
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Gurudatta Irale"
-        self.role = "Software Developer"
-        self.languages = ["Python", "C++", "JavaScript"]
-        self.interests = [
-            "Backend Development",
-            "Cloud Computing",
-            "Software Engineering"
-        ]
-
-    def current_focus(self):
-        return "Building, learning and improving"
-```
-
-- 🎓 Computer Engineering graduate
-- 🐍 Focused on Python and backend engineering
-- ⚙️ Working with Django, Flask and FastAPI
-- ☁️ Exploring AWS, GCP and Linux
-- 🎯 Interested in scalable applications and real-world problem solving
-
----
-
-### 02 / Technical Skills
-
-| Category       | Technologies                        |
-| -------------- | ----------------------------------- |
-| Languages      | Python, C++, JavaScript, Java       |
-| Backend        | Django, Flask, FastAPI, REST APIs   |
-| Frontend       | HTML, CSS, Bootstrap, React         |
-| Database       | MySQL, PostgreSQL, MongoDB          |
-| Cloud          | AWS, GCP                            |
-| DevOps & Tools | Linux, Git, GitHub, Postman, Docker |
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,django,flask,fastapi,react,mysql,mongodb,postgres,aws,gcp,linux,git,github,docker&perline=9](https://skillicons.dev/icons?i=python,cpp,java,js,django,flask,fastapi,react,mysql,mongodb,postgres,aws,gcp,linux,git,github,docker\&perline=9)" /> \</p>
-
----
-
-### 03 / Selected Projects
-
-\<table> \<tr> \<td width="50%"> \<h3>🚀 AutoInsight\</h3> \<p>Smart Data Preprocessing and Analytics platform for simplifying machine learning workflows.\</p> \<p>\<b>Stack:\</b> Python · Streamlit · Scikit-learn · XGBoost\</p> \</td> \<td width="50%"> \<h3>☁️ AWS Multi-Tier Website\</h3> \<p>Multi-tier web application deployed using AWS infrastructure and managed database services.\</p> \<p>\<b>Stack:\</b> AWS · EC2 · RDS · VPC · MySQL\</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3>📄 PDF Craft\</h3> \<p>PDF management application with document processing and REST API functionality.\</p> \<p>\<b>Stack:\</b> Flask · React · Python · REST API\</p> \</td> \<td width="50%"> \<h3>🍲 Recipe App\</h3> \<p>Web application for recipe management with Django backend functionality.\</p> \<p>\<b>Stack:\</b> Python · Django\</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3>🤖 Chatbot RAG\</h3> \<p>Exploring retrieval-augmented generation for intelligent conversational applications.\</p> \<p>\<b>Stack:\</b> Python · RAG · LLMs\</p> \</td> \<td width="50%"> \<h3>💻 More Projects\</h3> \<p>Explore my repositories to discover more experiments, learning projects and development work.\</p> \<p>\<a href="[https://github.com/iraleGurudatta?tab=repositories](https://github.com/iraleGurudatta?tab=repositories)">Browse all repositories →\</a>\</p> \</td> \</tr> \</table>
-
----
-
-### 04 / GitHub Analytics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=iraleGurudatta&show_icons=true&hide_border=true&theme=default&title_color=2563eb&icon_color=2563eb](https://github-readme-stats.vercel.app/api?username=iraleGurudatta\&show_icons=true\&hide_border=true\&theme=default\&title_color=2563eb\&icon_color=2563eb)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta&layout=compact&hide_border=true&theme=default&title_color=2563eb](https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta\&layout=compact\&hide_border=true\&theme=default\&title_color=2563eb)" /> \</p>
-
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=iraleGurudatta&theme=default&hide_border=true&ring=2563eb&fire=2563eb](https://streak-stats.demolab.com?user=iraleGurudatta\&theme=default\&hide_border=true\&ring=2563eb\&fire=2563eb)" /> \</p>
-
----
-
-### 05 / Contribution Activity
+\<h3 align="center">🐍 Python Developer | ⚙️ Backend Engineer | ☁️ Cloud Enthusiast\</h3>
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta&theme=minimal&hide_border=true&area=true&color=2563eb&line=2563eb](https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta\&theme=minimal\&hide_border=true\&area=true\&color=2563eb\&line=2563eb)" width="100%" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+with+Python+%26+Django;Exploring+Cloud+%26+Backend+Technologies;Turning+Ideas+into+Real+Projects+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&duration=2500\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+with+Python+%26+Django;Exploring+Cloud+%26+Backend+Technologies;Turning+Ideas+into+Real+Projects+%F0%9F%9A%80)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
 \</p>
 
 ---
 
-### 06 / Connect With Me
+## 🌟 About Me
 
-\<p align="center">
-&#x20; \<a href="[https://linkedin.com/in/guruirale/](https://linkedin.com/in/guruirale/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/iraleGurudatta](https://github.com/iraleGurudatta)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
+🎓 Computer Engineering graduate with an interest in software development.
+
+- 💻 Developing applications using Python and modern backend technologies.
+- 🐍 Exploring Django, Flask and FastAPI.
+- ☁️ Hands-on experience with AWS cloud infrastructure.
+- 🗄️ Working with MySQL, PostgreSQL and MongoDB.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Passionate about learning, building and solving real-world problems.
+
+---
+
+## 🧰 My Tech Universe
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js](https://skillicons.dev/icons?i=python,cpp,java,js)" />
 \</p>
 
-\<p align="center">
-&#x20; \<i>"Great software is built through curiosity, consistency and continuous learning."\</i>
+### ⚙️ Backend & Frontend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,flask,fastapi,react,html,css,bootstrap](https://skillicons.dev/icons?i=django,flask,fastapi,react,html,css,bootstrap)" />
 \</p>
 
-\<p align="center">
-&#x20; Thanks for visiting my profile! ⭐
+### 🗄️ Databases & Cloud
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,gcp](https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,gcp)" />
 \</p>
+
+### 🔧 Tools & Platforms
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,git,github,docker,vscode,postman](https://skillicons.dev/icons?i=linux,git,github,docker,vscode,postman)" /> \</p>
+
+---
+
+## 🚀 Projects That I've Built
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🧠 AutoInsight
+
+**Smart Data Preprocessing & Analytics**
+
+A no-code platform for data preprocessing, machine learning and analytics.
+
+`Python` `Streamlit` `Scikit-learn` `XGBoost`
+
+\</td>
+\<td width="50%" valign="top">
+
+### ☁️ AWS Multi-Tier Website
+
+**Cloud Infrastructure Project**
+
+Multi-tier web application with cloud infrastructure, managed database and load balancing.
+
+`AWS` `EC2` `RDS` `VPC` `MySQL`
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 📄 PDF Craft
+
+**PDF Management Application**
+
+PDF processing application supporting merging, splitting, compression and document operations.
+
+`Flask` `React` `Python` `REST API`
+
+\</td> \<td width="50%" valign="top">
+
+### 🍲 Recipe App
+
+**Django Web Application**
+
+A web application for managing and organizing recipes.
+
+`Python` `Django`
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 🤖 Chatbot RAG
+
+**AI & Intelligent Applications**
+
+Exploring retrieval-augmented generation and conversational AI.
+
+`Python` `RAG` `LLMs`
+
+\</td> \<td width="50%" valign="top">
+
+### 🌐 More Projects
+
+**Explore My Development Journey**
+
+Check out my repositories for more projects, experiments and coding practice.
+
+[Explore all repositories →](https://github.com/iraleGurudatta?tab=repositories)
+
+\</td> \</tr> \</table>
+
+---
+
+## 📊 GitHub Dashboard
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=iraleGurudatta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=iraleGurudatta\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=iraleGurudatta\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=iraleGurudatta&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=iraleGurudatta\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 My Contribution Graph
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=iraleGurudatta\&bg_color=1a1b27\&color=70a5fd\&line=bf91f3\&point=38bdae\&area=true\&hide_border=true)" width="100%" /> \</p>
+
+---
+
+## 🤝 Let's Connect!
+
+\<p align="center">   \<a href="[https://github.com/iraleGurudatta](https://github.com/iraleGurudatta)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/guruirale/](https://linkedin.com/in/guruirale/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=iraleGurudatta&label=Profile%20Visitors&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=iraleGurudatta\&label=Profile%20Visitors\&color=blueviolet\&style=for-the-badge)" /> \</p>
+
+\<h3 align="center">💜 Code. Create. Collaborate. Repeat. 🚀\</h3>
+
+\<p align="center">   \<i>Thanks for visiting my profile. Let's build something amazing!\</i> \</p>
