@@ -30,7 +30,7 @@ class Developer:
     role = "Backend Developer (Fresher)"
     education = "B.E. Computer Engineering, SPPU (2026)"
     stack = ["Python", "FastAPI", "Django", "Flask", "MongoDB", "AWS"]
-    building = "Job Application Tracker + Reminder API"
+    building = "Stageguard-AWS Resource Mangement and Finops"
     learning = ["System Design", "AWS", "LLM / RAG apps"]
     open_to = ["Pune", "Bangalore", "Remote"]
     contact = "gurudatta106@gmail.com"
